@@ -1,0 +1,18 @@
+{
+  "name": "portfolio-notifications",
+  "description": "Firebase Cloud Functions for portfolio email notifications",
+  "type": "module",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "firebase-functions": "^5.0.1",
+    "firebase-admin": "^12.1.0",
+    "resend": "^3.2.0"
+  }
+}
